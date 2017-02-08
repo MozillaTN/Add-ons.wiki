@@ -2,7 +2,7 @@
 
 **TEAM MEMBERS :**
 
-*  [MR.VISHWAPRASATH](https://web.telegram.org/#/im?p=@Iamvp7)
+*  [VISHWAPRASATH](https://web.telegram.org/#/im?p=@Iamvp7)
 *  [ASHLY ROSE](https://web.telegram.org/#/im?p=@ashly_rose)</br>
 *  [DINESH](https://web.telegram.org/#/im?p=@Dhinesh_Aj)</br>
 *  [VIGNESH](https://web.telegram.org/#/im?p=@viGuu )</br>
